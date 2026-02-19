@@ -48,3 +48,13 @@ The repo is organized by **iterations** (e.g. `ITR0`, `ITR1`). The main app live
 - **Team:** Group 6  
 
 ---
+
+## Wiki Pages
+
+- **Home** (this page) — overview and links  
+- [Getting Started](Getting-Started) — setup and run locally  
+- [Architecture](Architecture) — app structure and main modules  
+- [Contributing](Contributing) — branch workflow, PRs, style  
+
+
+---
